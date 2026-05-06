@@ -3,13 +3,12 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Het Bhalani</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" type="image/x-icon" href="assets/alien.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap"
     rel="stylesheet">
 </head>
@@ -40,7 +39,7 @@
         </div>
         <div class="hero-text">
           <h1>Hi, I'm Het Bhalani</h1>
-          <p class="tagline">AI Engineer | I build and ship intelligent systems end-to-end</p>
+          <p class="tagline">AI Engineer | Specializing in Generative AI, LLMs, and Agentic Workflows</p>
         </div>
       </div>
     </section>
@@ -48,7 +47,7 @@
     <section id="about">
       <h2>About Me</h2>
       <div class="about-content">
-       <p>I’m a 3rd-year CSE student who taught himself ML from scratch and turned that into real, deployed AI systems. From fine-tuning LLMs and building RAG pipelines to developing agentic workflows with LangGraph, I focus on solutions that go beyond notebooks and work in real-world environments.</p>
+       <p>I’m a 3rd-year CSE student who taught himself AI from scratch and turned that into real, deployed AI systems. From fine-tuning LLMs and building RAG pipelines to developing agentic workflows with LangGraph, I focus on solutions that go beyond notebooks and work in real-world environments.</p>
         <p>I handle the full stack - model training, FastAPI inference servers, and frontend interfaces. I’m particularly focused on building scalable, production-ready AI applications. If it involves transformers, NLP, or end-to-end AI systems, that’s where I spend most of my time.</p>
        <div class="stats-grid">
           <div class="stat-card">
@@ -56,7 +55,7 @@
             <div class="stat-label">Stars on GitHub</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">160+</div>
+            <div class="stat-number">200+</div>
             <div class="stat-label">LeetCode Problems</div>
           </div>
           <div class="stat-card">
@@ -87,17 +86,23 @@
     </div>
 
     <div class="skill-category">
-      <h3 class="category-title">AI / ML / NLP</h3>
+      <h3 class="category-title">AI / ML</h3>
       <div class="skills-grid">
         <span class="skill-badge ml-dl">PyTorch</span>
         <span class="skill-badge ml-dl">TensorFlow</span>
         <span class="skill-badge ml-dl">Scikit-learn</span>
-        <span class="skill-badge ml-dl">Hugging Face</span>
         <span class="skill-badge ml-dl">Transformers</span>
+        <span class="skill-badge ml-dl">LLMs</span>
+        <span class="skill-badge ml-dl">FineTuning(QLoRA, GGUF)</span>
+        <span class="skill-badge ml-dl">RAG</span>
+        <span class="skill-badge ml-dl">Tool-Calling</span>
+        <span class="skill-badge ml-dl">AI Agents</span>
+        <span class="skill-badge ml-dl">Memory Aware Systems</span>
         <span class="skill-badge ml-dl">LangChain</span>
         <span class="skill-badge ml-dl">LangGraph</span>
         <span class="skill-badge ml-dl">SpaCy</span>
         <span class="skill-badge ml-dl">NLTK</span>
+        <span class="skill-badge ml-dl">Hugging Face</span>
         <span class="skill-badge ml-dl">Groq</span>
         <span class="skill-badge ml-dl">llama.cpp</span>
       </div>
@@ -108,8 +113,8 @@
       <div class="skills-grid">
         <span class="skill-badge web-app">FastAPI</span>
         <span class="skill-badge web-app">React.js</span>
+        <span class="skill-badge web-app">Next.js</span>
         <span class="skill-badge web-app">Streamlit</span>
-        <span class="skill-badge web-app">Flask</span>
         <span class="skill-badge web-app">Node.js</span>
       </div>
     </div>
@@ -118,10 +123,10 @@
       <h3 class="category-title">Tools, Infra & Deployment</h3>
       <div class="skills-grid">
         <span class="skill-badge tools">Git</span>
+        <span class="skill-badge tools">AWS</span>
         <span class="skill-badge tools">Docker</span>
+        <span class="skill-badge tools">GitHub Actions</span>
         <span class="skill-badge tools">Huggingface Space</span>
-        <span class="skill-badge tools">Render</span>
-        <span class="skill-badge tools">Vercel</span>
         <span class="skill-badge tools">Linux</span>
         <span class="skill-badge tools">PostgreSQL</span>
         <span class="skill-badge tools">MongoDB</span>
@@ -181,7 +186,7 @@
         <div class="project-card featured">
           <div class="project-tag">AI</div>
           <h3>HetGPT</h3>
-          <p>Built a full-stack AI assistant with short-term + long-term memory, document RAG, tool-augmented responses, and a custom fine-tuned CS model (Qwen3-8B + QLoRA) deployed as a live REST API.</p>
+          <p>Full-stack AI assistant featuring dual memory architecture (short-term + long-term summarization), document RAG via FAISS/Pinecone, and tool-use integrations. Fine-tuned Qwen3-8B via QLoRA, quantized to GGUF, and deployed with a llama.cpp Docker backend.</p>
           <div class="tech-stack">
             <span>FastAPI</span>
             <span>Next.js</span>
@@ -199,11 +204,31 @@
             <a href="https://drive.google.com/file/d/1X2JjnWIvVChTFDV2AJYYduLC_WXKVT1s/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="project-link demo"><i class="fa-solid fa-circle-play" aria-hidden="true"></i>Demo Video</a>
           </div>
         </div>
-
+        <div class="project-card featured">
+          <div class="project-tag">AI</div>
+          <h3>BuzzBot</h3>
+          <p>Autonomous agentic pipeline using LangGraph and Airflow that fetches, dedups, and reranks daily articles. Features a non-blocking HITL workflow with Telegram and Redis checkpointing, deployed on AWS via GitHub Actions CI/CD.</p>
+          <div class="tech-stack">
+            <span>Python</span>
+            <span>LangGraph</span>
+            <span>Airflow</span>
+            <span>AWS</span>
+            <span>Docker</span>
+            <span>Redis</span>
+            <span>CI/CD</span>
+          </div>
+          <div class="project-meta">
+            <span>📅 2026</span>
+            <span>🤖 AI Newsletter Pipeline</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/hetbhalani/BuzzBot" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+          </div>
+        </div>
         <div class="project-card featured">
           <div class="project-tag">AI</div>
           <h3>Lexi - AI Writing Buddy</h3>
-          <p>Developed a Chrome extension with a FastAPI + LangGraph backend to provide inline writing assistance including grammar fixes, summarization, explanation, enhancement, translation, promptify, and iterative rewrites with tone control.</p>
+          <p>Chrome Extension (MV3) with a LangGraph-orchestrated backend for grammar fixes, summarization, and tone control. Features multilingual translation (15+ languages) and a "Promptify" feature to convert raw intent into high-yield prompts.</p>
           <div class="tech-stack">
             <span>Chrome Extension</span>
             <span>FastAPI</span>
@@ -214,7 +239,8 @@
             <span>📅 2026</span>
             <span>✍️ Writing Assistant</span>
           </div>
-          <a href="https://github.com/hetbhalani/Lexi" target="_blank" class="project-link">View Project →</a>
+            <a href="https://github.com/hetbhalani/Lexi" target="_blank" class="project-link">View Project →</a>
+            <a href="https://drive.google.com/file/d/13qbGvFOtS8FEZaxM5PUiEjoq7vt41elH/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link demo"><i class="fa-solid fa-circle-play" aria-hidden="true"></i>Demo Video</a>
         </div>
 
         <div class="project-card featured">
@@ -264,8 +290,7 @@
         <div class="project-card featured">
           <div class="project-tag">DL</div>
           <h3>Neural Network from Scratch</h3>
-          <p>Implemented an ANN architecture (784–64–10) using ReLU and Softmax layers. Derived and coded
-            backpropagation, gradient descent, and categorical cross-entropy loss manually.</p>
+          <p>Implemented an ANN architecture (784–64–10) from scratch using ReLU and Softmax. Coded backpropagation and gradient descent manually. Gained 37+ GitHub stars and 8 forks organically.</p>
           <div class="tech-stack">
             <span>Python</span>
             <span>NumPy</span>
@@ -281,7 +306,7 @@
         <div class="project-card">
           <div class="project-tag">ML</div>
           <h3>ML-Based Personal Finance Optimizer</h3>
-          <p>Led a 6-member hackathon team to build an intelligent finance app with bill scanning, transaction tracking, spending analysis, and prediction workflows powered by machine learning.</p>
+          <p>Led a team of 6 at Code Arena hackathon to build an intelligent finance app with bill scanning, transaction tracking, and prediction workflows providing personalized recommendations.</p>
           <div class="tech-stack">
             <span>Flutter</span>
             <span>Node.js</span>
@@ -306,10 +331,10 @@
           <div class="timeline-content">
             <h4>Teaching Assistant – Data Structures</h4>
             <p class="timeline-location">Darshan University, Rajkot, Gujarat</p>
-            <p class="timeline-date">Dec 2024 – Mar 2025</p>
+            <p class="timeline-date">Dec 2024 – May 2025</p>
             <ul>
               <li>Conducted lab sessions on data structures, guiding students in implementing algorithms in C</li>
-              <li>Helped clarify core concepts of DSA and assisted 80+ students with practical implementation</li>
+              <li>Helped clarify core concepts of DSA and assisted 100+ students with practical implementation across 80+ lab sessions.</li>
             </ul>
           </div>
         </div>
@@ -350,7 +375,7 @@
         <div class="achievement-item">
           <div class="achievement-icon">💻</div>
           <div class="achievement-content">
-            <h4>Solved 160+ Problems on LeetCode</h4>
+            <h4>Solved 200+ Problems on LeetCode</h4>
             <p>Strengthened DSA and problem-solving skills through consistent practice</p>
           </div>
         </div>
@@ -365,7 +390,7 @@
           <div class="achievement-icon" >👥</div>
           <div class="achievement-content">
             <h4>Hackathon Team Lead</h4>
-              <p>Led a team of 6 to build an ML-powered finance optimizer app at CodeArena <a href="https://github.com/hetbhalani/ML-Based-Personal-Finance-Optimizer" target="_blank" >View Project</a></p>
+              <p>Led a team of 6 to architect and deliver an ML-powered finance optimizer with personalized recommendations at Code Arena hackathon. <a href="https://github.com/hetbhalani/ML-Based-Personal-Finance-Optimizer" target="_blank" >View Project</a></p>
           </div>
         </div>
         <div class="achievement-item">
@@ -393,7 +418,7 @@
       </p>
 
       <div class="resume-download">
-        <a href="https://drive.google.com/uc?export=download&id=1SOu2SZYA871z5jeLJp26pd3UjtB6uhH5"
+        <a href="https://github.com/hetbhalani/resume/raw/main/Het_Bhalani_Resume.pdf"
           download="Het_Bhalani_Resume.pdf" class="resume-button">
           <i class="fa-solid fa-download"></i>
           Download Resume
@@ -412,6 +437,9 @@
         </a>
         <a href="https://linkedin.com/in/het-bhalani-20403b2a8/" target="_blank" aria-label="LinkedIn">
           <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://huggingface.co/hetbhalani" target="_blank" aria-label="Huggingface">
+          <i class="fa-brands fa-hugging-face"></i>
         </a>
         <a href="https://www.kaggle.com/hetbhalani9" target="_blank" aria-label="Kaggle">
           <i class="fa-brands fa-kaggle"></i>
