@@ -158,6 +158,30 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
 
+  // Show more / show less projects toggle
+  const projectsToggle = document.getElementById('projects-more-toggle');
+  const moreProjects = document.getElementById('more-projects');
+  if (projectsToggle && moreProjects) {
+    const toggleLabel = projectsToggle.querySelector('.projects-more-label');
+    projectsToggle.addEventListener('click', () => {
+      const isExpanded = projectsToggle.getAttribute('aria-expanded') === 'true';
+      projectsToggle.setAttribute('aria-expanded', String(!isExpanded));
+      moreProjects.hidden = isExpanded;
+      if (toggleLabel) {
+        toggleLabel.textContent = isExpanded ? 'Show More Projects' : 'Show Less Projects';
+      }
+      // Keep the reader oriented: reveal the expanded area, or return to the toggle after collapsing
+      try {
+        if (!isExpanded) {
+          moreProjects.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          projectsToggle.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      } catch (err) { /* scrolling is a nice-to-have */ }
+    });
+  }
+
+
   // Fix progress circles
   const progressCircles = document.querySelectorAll('.progress-circle');
   progressCircles.forEach((circle) => {
